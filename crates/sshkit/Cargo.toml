@@ -1,0 +1,14 @@
+[package]
+name = "sshkit"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "SSH client engine, sans-I/O (no_std + alloc)"
+publish = false # stays until ROADMAP.md D1 (the names) is decided
+
+[lints]
+workspace = true
+
+[dependencies]
+sshkit-proto = { path = "../sshkit-proto" }

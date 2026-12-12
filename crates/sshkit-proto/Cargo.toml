@@ -1,0 +1,11 @@
+[package]
+name = "sshkit-proto"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "SSH wire formats and role-neutral protocol state (no_std + alloc, no I/O)"
+publish = false # stays until ROADMAP.md D1 (the names) is decided
+
+[lints]
+workspace = true
